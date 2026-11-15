@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-14T10:15:41Z",
+  "generated_at": "2026-11-15T09:41:36Z",
   "threshold": 0.3,
-  "count": 2970,
+  "count": 2973,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -18280,16 +18280,6 @@
       "catalog_price": 189717
     },
     {
-      "kenteken_norm": "JVB74R",
-      "brand": "Kia",
-      "model": "Sportage",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 192728
-    },
-    {
       "kenteken_norm": "JVB81R",
       "brand": "Volkswagen",
       "model": "Polo",
@@ -27138,6 +27128,46 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 183945
+    },
+    {
+      "kenteken_norm": "NGD71G",
+      "brand": "Ford",
+      "model": "Fiesta",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 180122
+    },
+    {
+      "kenteken_norm": "NGD78Z",
+      "brand": "Citroen",
+      "model": "C3",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188753
+    },
+    {
+      "kenteken_norm": "NGD99Z",
+      "brand": "Seat",
+      "model": "Ibiza",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188218
+    },
+    {
+      "kenteken_norm": "NGF74B",
+      "brand": "Seat",
+      "model": "Ibiza",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 181344
     },
     {
       "kenteken_norm": "NJ955K",
