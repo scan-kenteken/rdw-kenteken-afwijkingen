@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-15T09:41:36Z",
+  "generated_at": "2026-11-18T14:07:31Z",
   "threshold": 0.3,
-  "count": 2973,
+  "count": 2977,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -14,6 +14,18 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 97026
+    },
+    {
+      "kenteken_norm": "GPZ29H",
+      "brand": "Concorde",
+      "model": "Centurion",
+      "score": 0.009,
+      "flags": [
+        "massa",
+        "cilinderinhoud",
+        "cilinderinhoud_per_cilinder"
+      ],
+      "catalog_price": 174763
     },
     {
       "kenteken_norm": "HVN19T",
@@ -22200,16 +22212,6 @@
       "catalog_price": 178137
     },
     {
-      "kenteken_norm": "KJS25L",
-      "brand": "Dacia",
-      "model": "Spring",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 1718967
-    },
-    {
       "kenteken_norm": "KJT27Z",
       "brand": "Mercedes-Benz",
       "model": "V-Klasse",
@@ -27160,6 +27162,16 @@
       "catalog_price": 188218
     },
     {
+      "kenteken_norm": "NGF38L",
+      "brand": "Peugeot",
+      "model": "2008",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 195084
+    },
+    {
       "kenteken_norm": "NGF74B",
       "brand": "Seat",
       "model": "Ibiza",
@@ -27168,6 +27180,36 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 181344
+    },
+    {
+      "kenteken_norm": "NGG06X",
+      "brand": "Mercedes-Benz",
+      "model": "B-Klasse",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 195597
+    },
+    {
+      "kenteken_norm": "NGG13G",
+      "brand": "Ford",
+      "model": "Fiesta",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 184966
+    },
+    {
+      "kenteken_norm": "NGG67G",
+      "brand": "Renault",
+      "model": "Captur",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 186378
     },
     {
       "kenteken_norm": "NJ955K",
