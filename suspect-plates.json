@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-18T14:07:31Z",
+  "generated_at": "2026-11-19T13:28:52Z",
   "threshold": 0.3,
-  "count": 2977,
+  "count": 2980,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6064,6 +6064,17 @@
         "bpm_te_laag"
       ],
       "catalog_price": 3052886
+    },
+    {
+      "kenteken_norm": "NGJ82P",
+      "brand": "Toyota",
+      "model": "C-Hr",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 5207944
     },
     {
       "kenteken_norm": "NR566V",
@@ -27210,6 +27221,26 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 186378
+    },
+    {
+      "kenteken_norm": "NGH79P",
+      "brand": "Kia",
+      "model": "Picanto",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 186029
+    },
+    {
+      "kenteken_norm": "NGJ17P",
+      "brand": "Seat",
+      "model": "Ibiza",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 182220
     },
     {
       "kenteken_norm": "NJ955K",
