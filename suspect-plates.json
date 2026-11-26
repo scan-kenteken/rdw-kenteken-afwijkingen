@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-20T07:36:59Z",
+  "generated_at": "2026-11-26T10:50:14Z",
   "threshold": 0.3,
-  "count": 2980,
+  "count": 2998,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -311,6 +311,17 @@
         "cilinderinhoud_per_cilinder"
       ],
       "catalog_price": 98493
+    },
+    {
+      "kenteken_norm": "NGN48T",
+      "brand": "Morelo",
+      "model": "Palace",
+      "score": 0.03,
+      "flags": [
+        "massa",
+        "cilinderinhoud"
+      ],
+      "catalog_price": 93064
     },
     {
       "kenteken_norm": "P547LP",
@@ -6075,6 +6086,39 @@
         "bpm_te_laag"
       ],
       "catalog_price": 5207944
+    },
+    {
+      "kenteken_norm": "NGS79J",
+      "brand": "Toyota",
+      "model": "Yaris",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 3008676
+    },
+    {
+      "kenteken_norm": "NGS81J",
+      "brand": "Peugeot",
+      "model": "3008",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 4538527
+    },
+    {
+      "kenteken_norm": "NGV84P",
+      "brand": "Xpeng",
+      "model": "L03",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 440617
     },
     {
       "kenteken_norm": "NR566V",
@@ -13283,16 +13327,6 @@
       "catalog_price": 188221
     },
     {
-      "kenteken_norm": "HXS07R",
-      "brand": "Ford",
-      "model": "Fusion",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 91090
-    },
-    {
       "kenteken_norm": "HXS69G",
       "brand": "Ford",
       "model": "Focus",
@@ -16751,16 +16785,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 197121
-    },
-    {
-      "kenteken_norm": "JLL06T",
-      "brand": "Skoda",
-      "model": "Octavia",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 207253
     },
     {
       "kenteken_norm": "JLL52T",
@@ -22083,16 +22107,6 @@
       "catalog_price": 236659
     },
     {
-      "kenteken_norm": "KJH67R",
-      "brand": "Chevrolet",
-      "model": "Lacetti",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 97034
-    },
-    {
       "kenteken_norm": "KJK27Z",
       "brand": "Skoda",
       "model": "Kamiq",
@@ -22771,16 +22785,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 184535
-    },
-    {
-      "kenteken_norm": "KNK80P",
-      "brand": "Mercedes-Benz",
-      "model": "Cla",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 282904
     },
     {
       "kenteken_norm": "KNL03T",
@@ -24401,16 +24405,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 176447
-    },
-    {
-      "kenteken_norm": "KVJ80H",
-      "brand": "Dacia",
-      "model": "Duster",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 300601
     },
     {
       "kenteken_norm": "KVJ90F",
@@ -27243,6 +27237,186 @@
       "catalog_price": 182220
     },
     {
+      "kenteken_norm": "NGK11J",
+      "brand": "Seat",
+      "model": "Leon",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 198780
+    },
+    {
+      "kenteken_norm": "NGK36K",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 182843
+    },
+    {
+      "kenteken_norm": "NGK51N",
+      "brand": "Toyota",
+      "model": "Yaris",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 184068
+    },
+    {
+      "kenteken_norm": "NGL06X",
+      "brand": "Peugeot",
+      "model": "208",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 187368
+    },
+    {
+      "kenteken_norm": "NGL29J",
+      "brand": "Volkswagen",
+      "model": "T-Cross",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 189701
+    },
+    {
+      "kenteken_norm": "NGL36H",
+      "brand": "Peugeot",
+      "model": "208",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188317
+    },
+    {
+      "kenteken_norm": "NGL42H",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 189118
+    },
+    {
+      "kenteken_norm": "NGN13H",
+      "brand": "Peugeot",
+      "model": "208",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 185165
+    },
+    {
+      "kenteken_norm": "NGN23G",
+      "brand": "Volkswagen",
+      "model": "Up",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 175321
+    },
+    {
+      "kenteken_norm": "NGN29F",
+      "brand": "Seat",
+      "model": "Arona",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 185411
+    },
+    {
+      "kenteken_norm": "NGN78S",
+      "brand": "Ford",
+      "model": "Focus",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 151112
+    },
+    {
+      "kenteken_norm": "NGP55R",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 200739
+    },
+    {
+      "kenteken_norm": "NGR43Z",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 282395
+    },
+    {
+      "kenteken_norm": "NGR51Z",
+      "brand": "Seat",
+      "model": "Ibiza",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 178863
+    },
+    {
+      "kenteken_norm": "NGR96P",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 176649
+    },
+    {
+      "kenteken_norm": "NGS45H",
+      "brand": "Volkswagen",
+      "model": "Caddy",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 192342
+    },
+    {
+      "kenteken_norm": "NGS84H",
+      "brand": "Mercedes-Benz",
+      "model": "A-Klasse",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 205115
+    },
+    {
+      "kenteken_norm": "NGS97J",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 197896
+    },
+    {
       "kenteken_norm": "NJ955K",
       "brand": "Renault",
       "model": "Megane",
@@ -27401,6 +27575,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 187133
+    },
+    {
+      "kenteken_norm": "P255TN",
+      "brand": "Dodge",
+      "model": "Viper",
+      "score": 0.1,
+      "flags": [
+        "cilinderinhoud"
+      ],
+      "catalog_price": 217896
     },
     {
       "kenteken_norm": "P256GZ",
