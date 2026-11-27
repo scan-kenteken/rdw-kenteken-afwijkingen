@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-26T10:50:14Z",
+  "generated_at": "2026-11-27T11:36:19Z",
   "threshold": 0.3,
-  "count": 2998,
+  "count": 3000,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6119,6 +6119,17 @@
         "bpm_te_laag"
       ],
       "catalog_price": 440617
+    },
+    {
+      "kenteken_norm": "NHB24B",
+      "brand": "Kia",
+      "model": "Stonic",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 192563
     },
     {
       "kenteken_norm": "NR566V",
@@ -20127,16 +20138,6 @@
       "catalog_price": 224688
     },
     {
-      "kenteken_norm": "KBH89Z",
-      "brand": "Volkswagen",
-      "model": "Polo",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 183353
-    },
-    {
       "kenteken_norm": "KBJ04V",
       "brand": "Renault",
       "model": "Kadjar",
@@ -22545,16 +22546,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 184282
-    },
-    {
-      "kenteken_norm": "KLJ85F",
-      "brand": "Ford",
-      "model": "Focus",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 259896
     },
     {
       "kenteken_norm": "KLK05S",
@@ -27415,6 +27406,36 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 197896
+    },
+    {
+      "kenteken_norm": "NGZ68T",
+      "brand": "Volkswagen",
+      "model": "Up",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 174864
+    },
+    {
+      "kenteken_norm": "NHB37B",
+      "brand": "Peugeot",
+      "model": "2008",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 195562
+    },
+    {
+      "kenteken_norm": "NHB64Z",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188583
     },
     {
       "kenteken_norm": "NJ955K",
