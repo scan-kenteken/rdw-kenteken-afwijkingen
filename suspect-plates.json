@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T09:28:12Z",
+  "generated_at": "2026-11-29T09:21:31Z",
   "threshold": 0.3,
-  "count": 3005,
+  "count": 3008,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -13327,6 +13327,16 @@
       "catalog_price": 188221
     },
     {
+      "kenteken_norm": "HXS07R",
+      "brand": "Ford",
+      "model": "Fusion",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 91090
+    },
+    {
       "kenteken_norm": "HXS69G",
       "brand": "Ford",
       "model": "Focus",
@@ -17347,16 +17357,6 @@
       "catalog_price": 210454
     },
     {
-      "kenteken_norm": "JPG56B",
-      "brand": "Mitsubishi",
-      "model": "Lancer",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 159555
-    },
-    {
       "kenteken_norm": "JPG81D",
       "brand": "Peugeot",
       "model": "2008",
@@ -18705,16 +18705,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 182401
-    },
-    {
-      "kenteken_norm": "JVX01S",
-      "brand": "Volkswagen",
-      "model": "T-Roc",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 194238
     },
     {
       "kenteken_norm": "JVX30S",
@@ -27485,6 +27475,46 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 181600
+    },
+    {
+      "kenteken_norm": "NHH62K",
+      "brand": "Kia",
+      "model": "Rio",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 173599
+    },
+    {
+      "kenteken_norm": "NHH66K",
+      "brand": "Renault",
+      "model": "Captur",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 185588
+    },
+    {
+      "kenteken_norm": "NHJ57S",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188978
+    },
+    {
+      "kenteken_norm": "NHJ95S",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 191778
     },
     {
       "kenteken_norm": "NJ955K",
