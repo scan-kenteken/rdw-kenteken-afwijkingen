@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T09:21:31Z",
+  "generated_at": "2026-12-06T10:12:03Z",
   "threshold": 0.3,
-  "count": 3008,
+  "count": 3028,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -112,6 +112,18 @@
       "catalog_price": 89592
     },
     {
+      "kenteken_norm": "XJ648L",
+      "brand": "Concorde",
+      "model": "Centurion",
+      "score": 0.009,
+      "flags": [
+        "massa",
+        "cilinderinhoud",
+        "cilinderinhoud_per_cilinder"
+      ],
+      "catalog_price": 142944
+    },
+    {
       "kenteken_norm": "Z461FV",
       "brand": "Morelo",
       "model": "Grand",
@@ -134,6 +146,18 @@
         "cilinderinhoud_per_cilinder"
       ],
       "catalog_price": 147688
+    },
+    {
+      "kenteken_norm": "ZR645F",
+      "brand": "Mercedes-Benz",
+      "model": "Actros",
+      "score": 0.009,
+      "flags": [
+        "massa",
+        "cilinderinhoud",
+        "cilinderinhoud_per_cilinder"
+      ],
+      "catalog_price": 209581
     },
     {
       "kenteken_norm": "ZV732K",
@@ -2381,17 +2405,6 @@
       "catalog_price": 182269
     },
     {
-      "kenteken_norm": "HZN42S",
-      "brand": "Opel",
-      "model": "Crossland",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 185134
-    },
-    {
       "kenteken_norm": "HZR11T",
       "brand": "Mini",
       "model": "One",
@@ -3193,17 +3206,6 @@
         "bpm_te_laag"
       ],
       "catalog_price": 183446
-    },
-    {
-      "kenteken_norm": "JLP08R",
-      "brand": "Suzuki",
-      "model": "Swift",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 178108
     },
     {
       "kenteken_norm": "JLP43R",
@@ -6119,6 +6121,28 @@
         "bpm_te_laag"
       ],
       "catalog_price": 192563
+    },
+    {
+      "kenteken_norm": "NHK82J",
+      "brand": "Volvo",
+      "model": "Xc60",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 7886816
+    },
+    {
+      "kenteken_norm": "NHR12L",
+      "brand": "Bmw",
+      "model": "3 Serie",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 6294723
     },
     {
       "kenteken_norm": "NR566V",
@@ -15067,6 +15091,16 @@
       "catalog_price": 184054
     },
     {
+      "kenteken_norm": "JFF87T",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 186700
+    },
+    {
       "kenteken_norm": "JFH16J",
       "brand": "Nissan",
       "model": "Qashqai",
@@ -16837,6 +16871,16 @@
       "catalog_price": 195500
     },
     {
+      "kenteken_norm": "JLP08R",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 178108
+    },
+    {
       "kenteken_norm": "JLP25S",
       "brand": "Volkswagen",
       "model": "Touran",
@@ -17617,16 +17661,6 @@
       "catalog_price": 194154
     },
     {
-      "kenteken_norm": "JRK92H",
-      "brand": "Volkswagen",
-      "model": "T-Roc",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 194248
-    },
-    {
       "kenteken_norm": "JRN10X",
       "brand": "Volkswagen",
       "model": "Golf",
@@ -17775,16 +17809,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 193119
-    },
-    {
-      "kenteken_norm": "JSF52F",
-      "brand": "Kia",
-      "model": "Sportage",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 212163
     },
     {
       "kenteken_norm": "JSF57V",
@@ -22097,16 +22121,6 @@
       "catalog_price": 182212
     },
     {
-      "kenteken_norm": "KJK37N",
-      "brand": "Alfa Romeo",
-      "model": "Giulia",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 537471
-    },
-    {
       "kenteken_norm": "KJK50P",
       "brand": "Mazda",
       "model": "Cx-5",
@@ -22745,16 +22759,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 205566
-    },
-    {
-      "kenteken_norm": "KNK79P",
-      "brand": "Jeep",
-      "model": "Renegade",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 184535
     },
     {
       "kenteken_norm": "KNL03T",
@@ -27317,16 +27321,6 @@
       "catalog_price": 151112
     },
     {
-      "kenteken_norm": "NGP55R",
-      "brand": "Volkswagen",
-      "model": "Golf",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 200739
-    },
-    {
       "kenteken_norm": "NGR43Z",
       "brand": "Volkswagen",
       "model": "Polo",
@@ -27517,6 +27511,206 @@
       "catalog_price": 191778
     },
     {
+      "kenteken_norm": "NHK42G",
+      "brand": "Mitsubishi",
+      "model": "Space Star",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 240609
+    },
+    {
+      "kenteken_norm": "NHK44L",
+      "brand": "Peugeot",
+      "model": "208",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188720
+    },
+    {
+      "kenteken_norm": "NHK75G",
+      "brand": "Ford",
+      "model": "Ecosport",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 184090
+    },
+    {
+      "kenteken_norm": "NHK91G",
+      "brand": "Renault",
+      "model": "Megane",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 148751
+    },
+    {
+      "kenteken_norm": "NHK96D",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 168218
+    },
+    {
+      "kenteken_norm": "NHN72G",
+      "brand": "Seat",
+      "model": "Leon",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 204044
+    },
+    {
+      "kenteken_norm": "NHP07J",
+      "brand": "Dacia",
+      "model": "Duster",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 126053
+    },
+    {
+      "kenteken_norm": "NHP37N",
+      "brand": "Seat",
+      "model": "Leon",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 197210
+    },
+    {
+      "kenteken_norm": "NHP80P",
+      "brand": "Toyota",
+      "model": "Yaris",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 181123
+    },
+    {
+      "kenteken_norm": "NHR16K",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 183863
+    },
+    {
+      "kenteken_norm": "NHR58K",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 179894
+    },
+    {
+      "kenteken_norm": "NHR69H",
+      "brand": "Citroen",
+      "model": "Berlingo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 373818
+    },
+    {
+      "kenteken_norm": "NHR70H",
+      "brand": "Citroen",
+      "model": "Berlingo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 373908
+    },
+    {
+      "kenteken_norm": "NHR79J",
+      "brand": "Peugeot",
+      "model": "108",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 179657
+    },
+    {
+      "kenteken_norm": "NHS24H",
+      "brand": "Renault",
+      "model": "Megane",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 186909
+    },
+    {
+      "kenteken_norm": "NHT48J",
+      "brand": "Nissan",
+      "model": "Leaf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 3300999
+    },
+    {
+      "kenteken_norm": "NHT93H",
+      "brand": "Ford",
+      "model": "Ecosport",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 185853
+    },
+    {
+      "kenteken_norm": "NHV28J",
+      "brand": "Peugeot",
+      "model": "Rifter",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188309
+    },
+    {
+      "kenteken_norm": "NHZ60F",
+      "brand": "Toyota",
+      "model": "Aygo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 176382
+    },
+    {
+      "kenteken_norm": "NHZ83J",
+      "brand": "Ford",
+      "model": "Fiesta",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 174537
+    },
+    {
       "kenteken_norm": "NJ955K",
       "brand": "Renault",
       "model": "Megane",
@@ -27525,6 +27719,26 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 275684
+    },
+    {
+      "kenteken_norm": "NJB09D",
+      "brand": "Toyota",
+      "model": "Prius",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 156744
+    },
+    {
+      "kenteken_norm": "NJB56D",
+      "brand": "Audi",
+      "model": "A3",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 209600
     },
     {
       "kenteken_norm": "NN213J",
@@ -29095,16 +29309,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 190712
-    },
-    {
-      "kenteken_norm": "T967NL",
-      "brand": "Renault",
-      "model": "Clio",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 177541
     },
     {
       "kenteken_norm": "T997HN",
