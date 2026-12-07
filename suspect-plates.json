@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T10:12:03Z",
+  "generated_at": "2026-12-07T08:09:13Z",
   "threshold": 0.3,
-  "count": 3028,
+  "count": 3030,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6143,6 +6143,28 @@
         "bpm_te_laag"
       ],
       "catalog_price": 6294723
+    },
+    {
+      "kenteken_norm": "NJB24N",
+      "brand": "Skoda",
+      "model": "Superb",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 770343
+    },
+    {
+      "kenteken_norm": "NJB54R",
+      "brand": "Suzuki",
+      "model": "S-Cross",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 2749895
     },
     {
       "kenteken_norm": "NR566V",
@@ -22541,16 +22563,6 @@
       "catalog_price": 184282
     },
     {
-      "kenteken_norm": "KLK05S",
-      "brand": "Opel",
-      "model": "Adam",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 188281
-    },
-    {
       "kenteken_norm": "KLK17B",
       "brand": "Seat",
       "model": "Ateca",
@@ -27729,6 +27741,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 156744
+    },
+    {
+      "kenteken_norm": "NJB47N",
+      "brand": "Toyota",
+      "model": "Yaris",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 181832
     },
     {
       "kenteken_norm": "NJB56D",
