@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T08:07:39Z",
+  "generated_at": "2026-12-09T08:09:59Z",
   "threshold": 0.3,
-  "count": 3030,
+  "count": 3027,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6409,17 +6409,6 @@
       "catalog_price": 103826
     },
     {
-      "kenteken_norm": "X027PF",
-      "brand": "Mercedes-Benz",
-      "model": "Cla",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 4594801
-    },
-    {
       "kenteken_norm": "X058VB",
       "brand": "Ds",
       "model": "3",
@@ -6506,17 +6495,6 @@
         "bpm_te_laag"
       ],
       "catalog_price": 424956
-    },
-    {
-      "kenteken_norm": "X551KN",
-      "brand": "Mercedes-Benz",
-      "model": "A-Klasse",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 2876225
     },
     {
       "kenteken_norm": "X622HV",
@@ -27553,16 +27531,6 @@
       "catalog_price": 184090
     },
     {
-      "kenteken_norm": "NHK91G",
-      "brand": "Renault",
-      "model": "Megane",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 148751
-    },
-    {
       "kenteken_norm": "NHK96D",
       "brand": "Volkswagen",
       "model": "Golf",
@@ -27761,6 +27729,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 209600
+    },
+    {
+      "kenteken_norm": "NJF32D",
+      "brand": "Kia",
+      "model": "Ceed",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 183720
     },
     {
       "kenteken_norm": "NN213J",
@@ -29591,16 +29569,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 145299
-    },
-    {
-      "kenteken_norm": "X807FH",
-      "brand": "Mercedes-Benz",
-      "model": "Eqc",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 5072848
     },
     {
       "kenteken_norm": "X808XF",
