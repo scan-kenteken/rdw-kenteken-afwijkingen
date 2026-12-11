@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T08:09:59Z",
+  "generated_at": "2026-12-10T08:03:54Z",
   "threshold": 0.3,
-  "count": 3027,
+  "count": 3031,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -13349,16 +13349,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 188221
-    },
-    {
-      "kenteken_norm": "HXS07R",
-      "brand": "Ford",
-      "model": "Fusion",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 91090
     },
     {
       "kenteken_norm": "HXS69G",
@@ -27731,6 +27721,16 @@
       "catalog_price": 209600
     },
     {
+      "kenteken_norm": "NJF20Z",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 195279
+    },
+    {
       "kenteken_norm": "NJF32D",
       "brand": "Kia",
       "model": "Ceed",
@@ -27739,6 +27739,46 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 183720
+    },
+    {
+      "kenteken_norm": "NJG05J",
+      "brand": "Kia",
+      "model": "Xceed",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188204
+    },
+    {
+      "kenteken_norm": "NJG14J",
+      "brand": "Citroen",
+      "model": "Berlingo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 187048
+    },
+    {
+      "kenteken_norm": "NJG66J",
+      "brand": "Kia",
+      "model": "Rio",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 179562
+    },
+    {
+      "kenteken_norm": "NJH91D",
+      "brand": "Dacia",
+      "model": "Lodgy",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 180013
     },
     {
       "kenteken_norm": "NN213J",
