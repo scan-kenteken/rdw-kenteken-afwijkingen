@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T08:03:54Z",
+  "generated_at": "2026-12-11T08:15:49Z",
   "threshold": 0.3,
-  "count": 3031,
+  "count": 3034,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -24141,6 +24141,16 @@
       "catalog_price": 186680
     },
     {
+      "kenteken_norm": "KTT54F",
+      "brand": "Audi",
+      "model": "A1",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 213959
+    },
+    {
       "kenteken_norm": "KTT84F",
       "brand": "Peugeot",
       "model": "208",
@@ -27779,6 +27789,26 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 180013
+    },
+    {
+      "kenteken_norm": "NJJ58D",
+      "brand": "Hyundai",
+      "model": "I20",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 184889
+    },
+    {
+      "kenteken_norm": "NJJ88V",
+      "brand": "Seat",
+      "model": "Leon",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 193113
     },
     {
       "kenteken_norm": "NN213J",
