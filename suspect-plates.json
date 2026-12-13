@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T08:15:49Z",
+  "generated_at": "2026-12-12T08:01:49Z",
   "threshold": 0.3,
-  "count": 3034,
+  "count": 3036,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6374,17 +6374,6 @@
         "bpm_te_laag"
       ],
       "catalog_price": 184165
-    },
-    {
-      "kenteken_norm": "T791ND",
-      "brand": "Mercedes-Benz",
-      "model": "E-Klasse",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 7623140
     },
     {
       "kenteken_norm": "T849LZ",
@@ -13349,6 +13338,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 188221
+    },
+    {
+      "kenteken_norm": "HXS07R",
+      "brand": "Ford",
+      "model": "Fusion",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 91090
     },
     {
       "kenteken_norm": "HXS69G",
@@ -21611,16 +21610,6 @@
       "catalog_price": 194094
     },
     {
-      "kenteken_norm": "KGS62B",
-      "brand": "Volkswagen",
-      "model": "T-Roc",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 194347
-    },
-    {
       "kenteken_norm": "KGS78J",
       "brand": "Peugeot",
       "model": "Rifter",
@@ -27809,6 +27798,36 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 193113
+    },
+    {
+      "kenteken_norm": "NJK10K",
+      "brand": "Citroen",
+      "model": "C3",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 182766
+    },
+    {
+      "kenteken_norm": "NJL90H",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 194559
+    },
+    {
+      "kenteken_norm": "NJL99X",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 176648
     },
     {
       "kenteken_norm": "NN213J",
