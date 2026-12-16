@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T08:01:49Z",
+  "generated_at": "2026-12-15T08:09:35Z",
   "threshold": 0.3,
-  "count": 3036,
+  "count": 3035,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6607,17 +6607,6 @@
       "catalog_price": 287109
     },
     {
-      "kenteken_norm": "Z356KF",
-      "brand": "Mercedes-Benz",
-      "model": "Gl",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 6552199
-    },
-    {
       "kenteken_norm": "Z371RF",
       "brand": "Lynk\u0026co",
       "model": "Lynk",
@@ -9308,16 +9297,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 192529
-    },
-    {
-      "kenteken_norm": "HKK76F",
-      "brand": "Volkswagen",
-      "model": "T-Roc",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 194390
     },
     {
       "kenteken_norm": "HKK76J",
@@ -12258,16 +12237,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 190146
-    },
-    {
-      "kenteken_norm": "HTP38Z",
-      "brand": "Kia",
-      "model": "Sportage",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 194635
     },
     {
       "kenteken_norm": "HTP43H",
@@ -27830,6 +27799,46 @@
       "catalog_price": 176648
     },
     {
+      "kenteken_norm": "NJN33S",
+      "brand": "Volkswagen",
+      "model": "Up",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 177292
+    },
+    {
+      "kenteken_norm": "NJR54P",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 198775
+    },
+    {
+      "kenteken_norm": "NJR66K",
+      "brand": "Mini",
+      "model": "One",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 189112
+    },
+    {
+      "kenteken_norm": "NJR79H",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 189982
+    },
+    {
       "kenteken_norm": "NN213J",
       "brand": "Land Rover",
       "model": "Freelander",
@@ -30340,16 +30349,6 @@
       "catalog_price": 126719
     },
     {
-      "kenteken_norm": "Z285GH",
-      "brand": "Audi",
-      "model": "Q4",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 6238499
-    },
-    {
       "kenteken_norm": "Z376JH",
       "brand": "Mercedes-Benz",
       "model": "C-Klasse",
@@ -30368,16 +30367,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 363808
-    },
-    {
-      "kenteken_norm": "Z703PN",
-      "brand": "Mercedes-Benz",
-      "model": "Eqa",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 625158
     },
     {
       "kenteken_norm": "Z733RD",
