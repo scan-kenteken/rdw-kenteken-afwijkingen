@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T08:09:35Z",
+  "generated_at": "2026-12-16T08:13:00Z",
   "threshold": 0.3,
-  "count": 3035,
+  "count": 3031,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -5747,17 +5747,6 @@
         "bpm_te_laag"
       ],
       "catalog_price": 546857
-    },
-    {
-      "kenteken_norm": "KZF94H",
-      "brand": "Audi",
-      "model": "A6",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 6080070
     },
     {
       "kenteken_norm": "KZJ49F",
@@ -17769,16 +17758,6 @@
       "catalog_price": 193119
     },
     {
-      "kenteken_norm": "JSF57V",
-      "brand": "Volkswagen",
-      "model": "Taigo",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 234604
-    },
-    {
       "kenteken_norm": "JSF62X",
       "brand": "Renault",
       "model": "Twingo",
@@ -22679,16 +22658,6 @@
       "catalog_price": 179303
     },
     {
-      "kenteken_norm": "KNG33G",
-      "brand": "Ford",
-      "model": "Fiesta",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 138372
-    },
-    {
       "kenteken_norm": "KNH90P",
       "brand": "Mazda",
       "model": "Cx-30",
@@ -25900,16 +25869,6 @@
     },
     {
       "kenteken_norm": "NBH46Z",
-      "brand": "Renault",
-      "model": "Megane",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 148156
-    },
-    {
-      "kenteken_norm": "NBH47Z",
       "brand": "Renault",
       "model": "Megane",
       "score": 0.1,
