@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T08:13:00Z",
+  "generated_at": "2026-12-18T08:15:18Z",
   "threshold": 0.3,
-  "count": 3031,
+  "count": 3032,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -8276,16 +8276,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 107509
-    },
-    {
-      "kenteken_norm": "HFP82V",
-      "brand": "Toyota",
-      "model": "Rav4",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 281030
     },
     {
       "kenteken_norm": "HFR35V",
@@ -27796,6 +27786,26 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 189982
+    },
+    {
+      "kenteken_norm": "NJV64L",
+      "brand": "Kia",
+      "model": "Picanto",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 173367
+    },
+    {
+      "kenteken_norm": "NJX13V",
+      "brand": "Suzuki",
+      "model": "Swift",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 179485
     },
     {
       "kenteken_norm": "NN213J",
