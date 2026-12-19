@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T08:15:18Z",
+  "generated_at": "2026-12-19T08:06:24Z",
   "threshold": 0.3,
-  "count": 3032,
+  "count": 3043,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -110,6 +110,18 @@
         "cilinderinhoud_per_cilinder"
       ],
       "catalog_price": 89592
+    },
+    {
+      "kenteken_norm": "X220GL",
+      "brand": "Stx",
+      "model": "Fh",
+      "score": 0.009,
+      "flags": [
+        "massa",
+        "cilinderinhoud",
+        "cilinderinhoud_per_cilinder"
+      ],
+      "catalog_price": 171030
     },
     {
       "kenteken_norm": "XJ648L",
@@ -14958,16 +14970,6 @@
       "catalog_price": 220973
     },
     {
-      "kenteken_norm": "JDZ25X",
-      "brand": "Volkswagen",
-      "model": "Polo",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 189488
-    },
-    {
       "kenteken_norm": "JDZ31K",
       "brand": "Volkswagen",
       "model": "T-Cross",
@@ -27806,6 +27808,116 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 179485
+    },
+    {
+      "kenteken_norm": "NJZ34R",
+      "brand": "Toyota",
+      "model": "C-Hr",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 195202
+    },
+    {
+      "kenteken_norm": "NKB22D",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 179724
+    },
+    {
+      "kenteken_norm": "NKB47F",
+      "brand": "Kia",
+      "model": "Rio",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 187990
+    },
+    {
+      "kenteken_norm": "NKB78P",
+      "brand": "Renault",
+      "model": "Megane",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 146566
+    },
+    {
+      "kenteken_norm": "NKD39F",
+      "brand": "Citroen",
+      "model": "C3",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 180196
+    },
+    {
+      "kenteken_norm": "NKD94D",
+      "brand": "Skoda",
+      "model": "Citigo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 180706
+    },
+    {
+      "kenteken_norm": "NKF81G",
+      "brand": "Toyota",
+      "model": "Aygo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 216422
+    },
+    {
+      "kenteken_norm": "NKF96D",
+      "brand": "Volkswagen",
+      "model": "Caddy",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 185770
+    },
+    {
+      "kenteken_norm": "NKG13G",
+      "brand": "Kia",
+      "model": "Niro",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 190980
+    },
+    {
+      "kenteken_norm": "NKG26G",
+      "brand": "Peugeot",
+      "model": "2008",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 187269
+    },
+    {
+      "kenteken_norm": "NKG69F",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 178703
     },
     {
       "kenteken_norm": "NN213J",
