@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:06:24Z",
+  "generated_at": "2026-12-20T08:44:53Z",
   "threshold": 0.3,
-  "count": 3043,
+  "count": 3037,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -5915,50 +5915,6 @@
       "catalog_price": 183012
     },
     {
-      "kenteken_norm": "NBD38L",
-      "brand": "Byd",
-      "model": "Seal",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 3791886
-    },
-    {
-      "kenteken_norm": "NBD39L",
-      "brand": "Byd",
-      "model": "Seal",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 3791886
-    },
-    {
-      "kenteken_norm": "NBD40L",
-      "brand": "Byd",
-      "model": "Seal",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 3791886
-    },
-    {
-      "kenteken_norm": "NBH52P",
-      "brand": "Byd",
-      "model": "Seal",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 3791886
-    },
-    {
       "kenteken_norm": "NBK51T",
       "brand": "Dacia",
       "model": "Sandero",
@@ -5979,28 +5935,6 @@
         "bpm_te_laag"
       ],
       "catalog_price": 190886
-    },
-    {
-      "kenteken_norm": "NBX14T",
-      "brand": "Byd",
-      "model": "Seal",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 3791886
-    },
-    {
-      "kenteken_norm": "NDF21Z",
-      "brand": "Byd",
-      "model": "Seal",
-      "score": 0.09,
-      "flags": [
-        "catalogusprijs_afwijkend",
-        "bpm_te_laag"
-      ],
-      "catalog_price": 3791886
     },
     {
       "kenteken_norm": "NDT08F",
@@ -27700,16 +27634,6 @@
       "catalog_price": 180013
     },
     {
-      "kenteken_norm": "NJJ58D",
-      "brand": "Hyundai",
-      "model": "I20",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 184889
-    },
-    {
       "kenteken_norm": "NJJ88V",
       "brand": "Seat",
       "model": "Leon",
@@ -27918,6 +27842,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 178703
+    },
+    {
+      "kenteken_norm": "NKH44S",
+      "brand": "Kia",
+      "model": "Picanto",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 184053
     },
     {
       "kenteken_norm": "NN213J",
