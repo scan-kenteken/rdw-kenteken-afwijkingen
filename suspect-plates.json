@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T08:44:53Z",
+  "generated_at": "2026-12-21T09:01:23Z",
   "threshold": 0.3,
-  "count": 3037,
+  "count": 3042,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6100,6 +6100,50 @@
         "bpm_te_laag"
       ],
       "catalog_price": 2749895
+    },
+    {
+      "kenteken_norm": "NKK50Z",
+      "brand": "Toyota",
+      "model": "Verso",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 1949087
+    },
+    {
+      "kenteken_norm": "NKK65T",
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 505362
+    },
+    {
+      "kenteken_norm": "NKK78P",
+      "brand": "Suzuki",
+      "model": "Across",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 4899130
+    },
+    {
+      "kenteken_norm": "NKK93X",
+      "brand": "Lexus",
+      "model": "Ux250h",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 5095575
     },
     {
       "kenteken_norm": "NR566V",
@@ -27852,6 +27896,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 184053
+    },
+    {
+      "kenteken_norm": "NKK06V",
+      "brand": "Audi",
+      "model": "A1",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 193224
     },
     {
       "kenteken_norm": "NN213J",
