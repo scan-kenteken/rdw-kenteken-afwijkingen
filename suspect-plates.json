@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T09:25:03Z",
+  "generated_at": "2026-12-24T08:05:12Z",
   "threshold": 0.3,
-  "count": 3042,
+  "count": 3054,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6144,6 +6144,17 @@
         "bpm_te_laag"
       ],
       "catalog_price": 5095575
+    },
+    {
+      "kenteken_norm": "NKR28V",
+      "brand": "Audi",
+      "model": "Q3",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 646610
     },
     {
       "kenteken_norm": "NR566V",
@@ -14946,6 +14957,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 220973
+    },
+    {
+      "kenteken_norm": "JDZ23L",
+      "brand": "Renault",
+      "model": "Clio",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 189770
     },
     {
       "kenteken_norm": "JDZ31K",
@@ -27906,6 +27927,106 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 193224
+    },
+    {
+      "kenteken_norm": "NKL10J",
+      "brand": "Hyundai",
+      "model": "Ioniq5",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 302319
+    },
+    {
+      "kenteken_norm": "NKL52P",
+      "brand": "Peugeot",
+      "model": "208",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 182746
+    },
+    {
+      "kenteken_norm": "NKP01F",
+      "brand": "Dacia",
+      "model": "Duster",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 1703576
+    },
+    {
+      "kenteken_norm": "NKR09T",
+      "brand": "Jeep",
+      "model": "Renegade",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 182108
+    },
+    {
+      "kenteken_norm": "NKR27G",
+      "brand": "Ford",
+      "model": "Ecosport",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 181148
+    },
+    {
+      "kenteken_norm": "NKR40T",
+      "brand": "Bmw",
+      "model": "1 Serie",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 192442
+    },
+    {
+      "kenteken_norm": "NKR55T",
+      "brand": "Ford",
+      "model": "Fiesta",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 179612
+    },
+    {
+      "kenteken_norm": "NKR73N",
+      "brand": "Renault",
+      "model": "Captur",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 326148
+    },
+    {
+      "kenteken_norm": "NKR81F",
+      "brand": "Ford",
+      "model": "Focus",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 195867
+    },
+    {
+      "kenteken_norm": "NKR90H",
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 188465
     },
     {
       "kenteken_norm": "NN213J",
