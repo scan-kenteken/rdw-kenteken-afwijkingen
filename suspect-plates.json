@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T08:05:12Z",
+  "generated_at": "2026-12-25T08:07:30Z",
   "threshold": 0.3,
-  "count": 3054,
+  "count": 3053,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -25859,16 +25859,6 @@
       "catalog_price": 175425
     },
     {
-      "kenteken_norm": "NBH46Z",
-      "brand": "Renault",
-      "model": "Megane",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 148156
-    },
-    {
       "kenteken_norm": "NBH92X",
       "brand": "Seat",
       "model": "Leon",
@@ -25947,16 +25937,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 190198
-    },
-    {
-      "kenteken_norm": "NBK16S",
-      "brand": "Renault",
-      "model": "Megane",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 148156
     },
     {
       "kenteken_norm": "NBK46R",
@@ -28027,6 +28007,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 188465
+    },
+    {
+      "kenteken_norm": "NKX43P",
+      "brand": "Opel",
+      "model": "Astra",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 186449
     },
     {
       "kenteken_norm": "NN213J",
