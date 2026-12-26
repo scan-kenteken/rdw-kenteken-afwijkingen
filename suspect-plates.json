@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T08:07:30Z",
+  "generated_at": "2026-12-26T08:09:16Z",
   "threshold": 0.3,
-  "count": 3053,
+  "count": 3058,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -74,6 +74,18 @@
         "cilinderinhoud_per_cilinder"
       ],
       "catalog_price": 226221
+    },
+    {
+      "kenteken_norm": "NLD36D",
+      "brand": "Dembell",
+      "model": "Dembell",
+      "score": 0.009,
+      "flags": [
+        "massa",
+        "cilinderinhoud",
+        "cilinderinhoud_per_cilinder"
+      ],
+      "catalog_price": 174763
     },
     {
       "kenteken_norm": "P317HB",
@@ -28017,6 +28029,46 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 186449
+    },
+    {
+      "kenteken_norm": "NKZ11K",
+      "brand": "Kia",
+      "model": "Ceed",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 182869
+    },
+    {
+      "kenteken_norm": "NKZ92K",
+      "brand": "Ford",
+      "model": "Fiesta",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 175998
+    },
+    {
+      "kenteken_norm": "NKZ99J",
+      "brand": "Opel",
+      "model": "Grandland",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 199663
+    },
+    {
+      "kenteken_norm": "NLB79J",
+      "brand": "Mercedes-Benz",
+      "model": "A-Klasse",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 197998
     },
     {
       "kenteken_norm": "NN213J",
