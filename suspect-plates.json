@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T08:09:16Z",
+  "generated_at": "2026-12-27T08:08:56Z",
   "threshold": 0.3,
-  "count": 3058,
+  "count": 3063,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6167,6 +6167,17 @@
         "bpm_te_laag"
       ],
       "catalog_price": 646610
+    },
+    {
+      "kenteken_norm": "NLF55B",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 3520640
     },
     {
       "kenteken_norm": "NR566V",
@@ -14979,6 +14990,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 189770
+    },
+    {
+      "kenteken_norm": "JDZ25X",
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 189488
     },
     {
       "kenteken_norm": "JDZ31K",
@@ -28069,6 +28090,36 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 197998
+    },
+    {
+      "kenteken_norm": "NLD54P",
+      "brand": "Seat",
+      "model": "Ibiza",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 180271
+    },
+    {
+      "kenteken_norm": "NLD58Z",
+      "brand": "Hyundai",
+      "model": "I10",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 178244
+    },
+    {
+      "kenteken_norm": "NLD84N",
+      "brand": "Kia",
+      "model": "Stonic",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 186273
     },
     {
       "kenteken_norm": "NN213J",
