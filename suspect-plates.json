@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T08:12:46Z",
+  "generated_at": "2026-12-31T08:24:08Z",
   "threshold": 0.3,
-  "count": 3063,
+  "count": 3069,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -6178,6 +6178,39 @@
         "bpm_te_laag"
       ],
       "catalog_price": 3520640
+    },
+    {
+      "kenteken_norm": "NLJ02X",
+      "brand": "Byd",
+      "model": "Seal",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 4401057
+    },
+    {
+      "kenteken_norm": "NLJ97V",
+      "brand": "Byd",
+      "model": "Seal",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 4401057
+    },
+    {
+      "kenteken_norm": "NLK49D",
+      "brand": "Skoda",
+      "model": "Kodiaq",
+      "score": 0.09,
+      "flags": [
+        "catalogusprijs_afwijkend",
+        "bpm_te_laag"
+      ],
+      "catalog_price": 5037164
     },
     {
       "kenteken_norm": "NR566V",
@@ -28120,6 +28153,36 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 186273
+    },
+    {
+      "kenteken_norm": "NLJ40D",
+      "brand": "Kia",
+      "model": "Rio",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 177598
+    },
+    {
+      "kenteken_norm": "NLK37B",
+      "brand": "Peugeot",
+      "model": "208",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 177952
+    },
+    {
+      "kenteken_norm": "NLK88S",
+      "brand": "Audi",
+      "model": "Q5",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 6401855
     },
     {
       "kenteken_norm": "NN213J",
