@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T08:24:08Z",
+  "generated_at": "2027-01-01T08:09:09Z",
   "threshold": 0.3,
-  "count": 3069,
+  "count": 3070,
   "plates": [
     {
       "kenteken_norm": "ZN796H",
@@ -8923,16 +8923,6 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 193322
-    },
-    {
-      "kenteken_norm": "HJL50K",
-      "brand": "Volkswagen",
-      "model": "T-Roc",
-      "score": 0.1,
-      "flags": [
-        "catalogusprijs_afwijkend"
-      ],
-      "catalog_price": 194602
     },
     {
       "kenteken_norm": "HJL69L",
@@ -24195,6 +24185,16 @@
       "catalog_price": 180920
     },
     {
+      "kenteken_norm": "KTV36D",
+      "brand": "Ford",
+      "model": "Ecosport",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 187585
+    },
+    {
       "kenteken_norm": "KTV36Z",
       "brand": "Kia",
       "model": "Ceed",
@@ -28183,6 +28183,16 @@
         "catalogusprijs_afwijkend"
       ],
       "catalog_price": 6401855
+    },
+    {
+      "kenteken_norm": "NLP89K",
+      "brand": "Fiat",
+      "model": "500",
+      "score": 0.1,
+      "flags": [
+        "catalogusprijs_afwijkend"
+      ],
+      "catalog_price": 186596
     },
     {
       "kenteken_norm": "NN213J",
